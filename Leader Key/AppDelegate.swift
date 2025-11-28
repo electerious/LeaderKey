@@ -141,6 +141,7 @@ class AppDelegate: NSObject, NSApplicationDelegate,
   }
 
   func show() {
+    NSApp.activate(ignoringOtherApps: true)
     controller.show()
   }
 
